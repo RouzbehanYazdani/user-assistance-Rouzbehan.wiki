@@ -27,4 +27,4 @@ The Calculator includes converters for thirteen units:
 
 Enter a value to see its equivalent in all related units.
 
-*Currency conversion requires a live data connection to fetch updated exchange rates.
+*_Currency conversion requires a live data connection to fetch updated exchange rates._
